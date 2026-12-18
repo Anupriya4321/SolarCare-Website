@@ -1,0 +1,254 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5faf6;
+    color: #333;
+}
+
+/* Navbar */
+.navbar-brand {
+    color: #168044 !important;
+    font-size: 25px;
+}
+
+.navbar-brand i {
+    color: #f5b400;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin: 0 8px;
+}
+
+.login-btn {
+    border: 1px solid #168044;
+    color: #168044;
+    border-radius: 25px;
+    padding: 8px 23px;
+}
+
+.login-btn:hover {
+    background: #168044;
+    color: white;
+}
+
+/* Register Section */
+.register-section {
+    padding: 65px 0;
+}
+
+.register-left {
+    margin-bottom: 25px;
+}
+
+.register-image {
+    min-height: 620px;
+    height: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+
+    background:
+        linear-gradient(rgba(4, 65, 35, .80), rgba(4, 65, 35, .85)),
+        url("https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1200");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+}
+
+.image-overlay {
+    padding: 45px;
+    color: white;
+}
+
+.register-tag {
+    color: #ffd34e;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.image-overlay h1 {
+    font-size: 40px;
+    font-weight: 750;
+    margin: 20px 0;
+}
+
+.image-overlay p {
+    line-height: 1.8;
+    color: #e3eee6;
+    margin-bottom: 30px;
+}
+
+.register-feature {
+    margin: 18px 0;
+    font-size: 16px;
+}
+
+.register-feature i {
+    color: #ffd34e;
+    margin-right: 10px;
+}
+
+/* Register Card */
+.register-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, .07);
+}
+
+.register-heading {
+    margin-bottom: 30px;
+}
+
+.register-heading h2 {
+    color: #155b35;
+    font-size: 30px;
+    font-weight: 750;
+}
+
+.register-heading p {
+    color: #777;
+    margin-top: 8px;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #444;
+}
+
+.form-control {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.form-control:focus {
+    border-color: #168044;
+    box-shadow: 0 0 0 3px rgba(22, 128, 68, .1);
+}
+
+/* Password */
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 42px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 14px;
+    top: 15px;
+    color: #777;
+    cursor: pointer;
+}
+
+/* Terms */
+.form-check-input:checked {
+    background-color: #168044;
+    border-color: #168044;
+}
+
+.form-check-label {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Button */
+.register-btn {
+    width: 100%;
+    padding: 13px;
+    background: #168044;
+    color: white;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.register-btn:hover {
+    background: #105c30;
+    color: white;
+}
+
+#registerMessage {
+    font-weight: 600;
+}
+
+/* Login Link */
+.login-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #666;
+}
+
+.login-link a {
+    color: #168044;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+.register-footer {
+    background: #103d27;
+    color: white;
+    padding: 35px 15px;
+}
+
+.register-footer h4 {
+    font-weight: bold;
+}
+
+.register-footer h4 i {
+    color: #ffc928;
+}
+
+.register-footer p {
+    color: #cbd9d0;
+    margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .register-image {
+        min-height: 350px;
+    }
+}
+
+@media (max-width: 576px) {
+    .register-section {
+        padding: 30px 0;
+    }
+
+    .register-card {
+        padding: 25px 18px;
+    }
+
+    .register-heading h2 {
+        font-size: 25px;
+    }
+
+    .image-overlay {
+        padding: 30px;
+    }
+
+    .image-overlay h1 {
+        font-size: 30px;
+    }
+}
